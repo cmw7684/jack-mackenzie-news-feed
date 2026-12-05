@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Jack and Mackenzie News</title>
+    <link>https://cmw7684.github.io/jack-mackenzie-news-feed/</link>
+    <atom:link href="https://cmw7684.github.io/jack-mackenzie-news-feed/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>A daily video news show for Jack and Mackenzie, presented by Dad.</description>
+    <language>en-gb</language>
+    <lastBuildDate>Sat, 05 Dec 2026 15:34:17 +0000</lastBuildDate>
+    <itunes:author>Chris Weeks</itunes:author>
+    <itunes:image href="https://cmw7684.github.io/jack-mackenzie-news-feed/cover.jpg"/>
+    <image><url>https://cmw7684.github.io/jack-mackenzie-news-feed/cover.jpg</url><title>Jack and Mackenzie News</title><link>https://cmw7684.github.io/jack-mackenzie-news-feed/</link></image>
+    <itunes:category text="Kids &amp; Family"><itunes:category text="Education for Kids"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+
+  </channel>
+</rss>
