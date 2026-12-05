@@ -6,13 +6,22 @@
     <atom:link href="https://cmw7684.github.io/jack-mackenzie-news-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily video news show for Jack and Mackenzie, presented by Dad.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sat, 05 Dec 2026 15:34:17 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:56:29 +0000</lastBuildDate>
     <itunes:author>Chris Weeks</itunes:author>
     <itunes:image href="https://cmw7684.github.io/jack-mackenzie-news-feed/cover.jpg"/>
     <image><url>https://cmw7684.github.io/jack-mackenzie-news-feed/cover.jpg</url><title>Jack and Mackenzie News</title><link>https://cmw7684.github.io/jack-mackenzie-news-feed/</link></image>
     <itunes:category text="Kids &amp; Family"><itunes:category text="Education for Kids"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-
+    <item>
+      <title>Jack and Mackenzie News - Saturday 5 December</title>
+      <description>A baby hippo at Longleat, a space probe slingshots past Earth, wild kiwis return to Wellington, 1,000 rock iguanas back in the wild, a chance of Christmas snow, Walt Disney's birthday, Cute Corner lion cubs and red pandas, and spellings: class, grass, its.</description>
+      <itunes:summary>A baby hippo at Longleat, a space probe slingshots past Earth, wild kiwis return to Wellington, 1,000 rock iguanas back in the wild, a chance of Christmas snow, Walt Disney's birthday, Cute Corner lion cubs and red pandas, and spellings: class, grass, its.</itunes:summary>
+      <pubDate>Sat, 05 Dec 2026 15:56:29 +0000</pubDate>
+      <guid isPermaLink="false">jmnews-e19a820a9d1d1c61</guid>
+      <enclosure url="https://files2.heygen.ai/movio/video/b9361a7c2e00dcc6a36a73779235b818/f866bca084204499bf490bb9ead08932/caption.mp4?Expires=1797090744&amp;Signature=F3J6Dbo22X2dTwy3MWgFlUMPMNmRoJNuOq4PAF0W104b0jJP0kM6RUAUttFTorhjFcDLyvgWipp347tjgXzV98FvVQkpaOwmYhdW1lCCclkcJ6MXHMwaMnj268e8UuL5--OyNxKpcIeuVj2JLNdcUhZw2rNLZdyHwOT0T4WI~-OOl~Bk-A8cQF71X~GVyBIsX2TiBcsFeauEiebTE32SMgjhG0rtoEtdgNdd5ZIsHTeSjvcbci9KrIony3nxule~8DkLdHVm2jgrhg5lXsSdg2j~tTwWmiti3xPSBzHXi2a7~vxD6ybL369xcA8UL-6C0HQj~ojWb2RL70LgpWKdmg__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
