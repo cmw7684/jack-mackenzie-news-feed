@@ -6,13 +6,23 @@
     <atom:link href="https://cmw7684.github.io/jack-mackenzie-news-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily video news show for Jack and Mackenzie, presented by Dad.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sat, 05 Dec 2026 15:56:29 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:12:48 +0000</lastBuildDate>
     <itunes:author>Chris Weeks</itunes:author>
     <itunes:image href="https://cmw7684.github.io/jack-mackenzie-news-feed/cover.jpg"/>
     <image><url>https://cmw7684.github.io/jack-mackenzie-news-feed/cover.jpg</url><title>Jack and Mackenzie News</title><link>https://cmw7684.github.io/jack-mackenzie-news-feed/</link></image>
     <itunes:category text="Kids &amp; Family"><itunes:category text="Education for Kids"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Jack and Mackenzie News - Monday 7 December</title>
+      <description>Trafalgar Square Christmas tree, Geminid shooting stars, Taipei Zoo penguin parade, a hospital plan for England, water bears on Mars, a baby giraffe in Florida, On This Day: Apollo 17, Disney World Countdown, Cute Corner lion cubs and a baby sloth. Spellings: class, grass, its.</description>
+      <itunes:summary>Trafalgar Square Christmas tree, Geminid shooting stars, Taipei Zoo penguin parade, a hospital plan for England, water bears on Mars, a baby giraffe in Florida, On This Day: Apollo 17, Disney World Countdown, Cute Corner lion cubs and a baby sloth. Spellings: class, grass, its.</itunes:summary>
+      <pubDate>Mon, 07 Dec 2026 06:12:48 +0000</pubDate>
+      <guid isPermaLink="false">jmnews-404083900c8ff3aa</guid>
+      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/51eda945760958a68465e69904b24c46.mp4?Expires=1797228527&amp;Signature=VY3DN~RywxscfOsUuuw0D~v4AgVedkS2OpmY~lTV5AP1RAqMJi0QJyMZBIJFIS1Yo1Af3~mnC9CK4wmfHmnt3lkyio8yFQwlQ8pgxMk0KhoWW7F0yd9mx8avlOvbXZAQzUaX3DbTNZ0--lLDR2dhFZGg6K~yQD~u4h3VnChq-tLq4n2YrbnCt5P3kKALcRQrI8Vz2nFVGkHVv~DWiilCnpQKOu65RjDWtrM-JjOm3LhsYgU79g5S~CMX~W2BVghOJxDpqfzDS9HADWIFza9WkBRgVXur9PQ02zjPjUCQIEJnzFxzesNO1Ei2Yeqqmox4iVPZOUBDjirzXUWDUy7pFA__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Jack and Mackenzie News - Saturday 5 December</title>
       <description>A baby hippo at Longleat, a space probe slingshots past Earth, wild kiwis return to Wellington, 1,000 rock iguanas back in the wild, a chance of Christmas snow, Walt Disney's birthday, Cute Corner lion cubs and red pandas, and spellings: class, grass, its.</description>
