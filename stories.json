@@ -1,0 +1,34 @@
+[
+  {
+    "date": "2026-12-05",
+    "note": "Reconstructed from the feed description; source links not recorded for this episode.",
+    "stories": [
+      {"segment": "news", "for": "Mackenzie", "summary": "A baby hippo at Longleat", "source": ""},
+      {"segment": "news", "for": "Jack", "summary": "A space probe slingshots past Earth (likely NASA's Europa Clipper)", "source": ""},
+      {"segment": "news", "for": "both", "summary": "Wild kiwis return to Wellington", "source": ""},
+      {"segment": "news", "for": "both", "summary": "1,000 rock iguanas released back into the wild", "source": ""},
+      {"segment": "news", "for": "both", "summary": "A chance of Christmas snow (weather outlook)", "source": ""},
+      {"segment": "cute_corner", "for": "Mackenzie", "summary": "Lion cubs (probably Zoo Knoxville's Bisky, Sammie and Sika)", "source": ""},
+      {"segment": "cute_corner", "for": "Mackenzie", "summary": "Red pandas", "source": ""}
+    ],
+    "on_this_day": "Walt Disney's birthday (5 December 1901)",
+    "disney_fact": "",
+    "spellings": ["class", "grass", "its"]
+  },
+  {
+    "date": "2026-12-07",
+    "stories": [
+      {"segment": "news", "for": "both", "summary": "Norway's Christmas tree in Trafalgar Square switched on (Thu 3 Dec)", "source": "https://www.timeout.com/london/news/trafalgar-square-christmas-tree-lights-switch-on-2026-this-week-113026"},
+      {"segment": "news", "for": "Jack", "summary": "Geminid meteor shower has begun, peaks night of 13-14 Dec", "source": "https://space.com/stargazing/meteor-showers/the-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-shooting-star-displays-of-2026"},
+      {"segment": "news", "for": "Mackenzie", "summary": "Taipei Zoo African penguin parade", "source": "https://timeslive.co.za/news/world/2026-12-03-endangered-african-penguin-parade-enchants-onlookers-at-taipei-zoo"},
+      {"segment": "news", "for": "both", "summary": "Government deadlines for England's hospitals to end corridor care by end of 2028", "source": "https://www.itv.com/news/2026-12-06/hospitals-given-deadline-to-end-corridor-care-after-itv-news-investigation"},
+      {"segment": "news", "for": "Jack", "summary": "Tardigrades (water bears) could survive on Mars for 1,000+ years", "source": "https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say"},
+      {"segment": "news", "for": "Mackenzie", "summary": "Baby giraffe born at Brevard Zoo, Florida (mother Tisa)", "source": "https://www.wesh.com/article/brevard-zoo-celebrates-birth-of-another-endangered-giraffe/74617080"},
+      {"segment": "cute_corner", "for": "Mackenzie", "summary": "Zoo Knoxville lion cub brothers Bisky, Sammie and Sika meet", "source": "https://wvlt.tv/2026/12/05/threes-pride-zoo-knoxvilles-lion-cub-brothers-meet-first-time"},
+      {"segment": "cute_corner", "for": "Mackenzie", "summary": "Baby sloth born to Flo at Dudley Zoo", "source": "https://www.expressandstar.com/news/dudley-zoo-baby-sloth-9365107"}
+    ],
+    "on_this_day": "Apollo 17 launch, last crewed Moon flight (7 December 1972)",
+    "disney_fact": "Four theme parks; Cinderella Castle is 189 ft tall with blue and gold turrets",
+    "spellings": ["class", "grass", "its"]
+  }
+]
