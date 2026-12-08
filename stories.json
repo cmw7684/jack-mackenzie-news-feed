@@ -147,5 +147,82 @@
         "everybody"
       ]
     }
+  },
+  {
+    "date": "2026-12-08",
+    "stories": [
+      {
+        "segment": "news",
+        "for": "Mackenzie",
+        "summary": "More than 1,300 grey seal pups born this season at Donna Nook beach, Lincolnshire",
+        "source": "https://gi-grimsby.co.uk/2026/12/03/more-than-1300-seal-pups-born-at-donna-nook-in-a-month/"
+      },
+      {
+        "segment": "news",
+        "for": "Jack",
+        "summary": "NASA releases first images from the Nancy Grace Roman Space Telescope (7 Dec), incl. Milky Way centre with ~300 million stars",
+        "source": "https://www.astronomy.com/science/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+      },
+      {
+        "segment": "news",
+        "for": "both",
+        "summary": "Christmas Jumper Day on Thursday 10 Dec 2026 for Save the Children",
+        "source": "https://www.discoup.com/uk/news-christmas-jumper-day.html"
+      },
+      {
+        "segment": "news",
+        "for": "Mackenzie",
+        "summary": "Eurasian otters return to Seoul's rivers (27 otters, mum and two babies under Jamsil Bridge)",
+        "source": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/"
+      },
+      {
+        "segment": "news",
+        "for": "Jack",
+        "summary": "China's Tianwen-2 collects first sample from tiny asteroid Kamo'oalewa (5 Dec); return to Earth Nov 2027",
+        "source": "https://dailygalaxy.com/2026/12/tianwen-2-collects-first-samples-asteroid/"
+      },
+      {
+        "segment": "news",
+        "for": "Mackenzie",
+        "summary": "Elm tree lifted and moved to Roehampton Gate in Richmond Park instead of being cut down",
+        "source": "https://londonminute.substack.com/p/london-minute-7-december-2026"
+      },
+      {
+        "segment": "cute_corner",
+        "for": "Mackenzie",
+        "summary": "Two male cheetah cubs born at Hamerton Zoo Park, Cambridgeshire (parents Jetts and Apollo)",
+        "source": "https://www.express-gazette.com/science-space/cheetah-cubs-born-at-uk-zoo-as-part-of-breeding-program-263207"
+      },
+      {
+        "segment": "cute_corner",
+        "for": "Mackenzie",
+        "summary": "Baby hippo girl born 8 Nov at Prague Zoo to mum Maruska, first hippo calf there in 10 years",
+        "source": "https://www.zoopraha.cz/en"
+      }
+    ],
+    "on_this_day": "SpaceX Dragon (COTS Demo Flight 1) orbits Earth and splashes down safely, first commercial spacecraft recovered from orbit (8 December 2010)",
+    "disney_fact": "Animal Kingdom's Tree of Life has 337 animal carvings and over 103,000 leaves",
+    "spellings": [
+      "tries",
+      "flies",
+      "cries"
+    ],
+    "spelling_list": {
+      "source": "Gmail 'Spellings' email of 7 Dec 2026",
+      "attachment": "Spellings_6C__Week_1.docx",
+      "list": [
+        "tries",
+        "flies",
+        "cries",
+        "carries",
+        "cities",
+        "studies",
+        "families",
+        "plant",
+        "grass",
+        "fast",
+        "beautiful"
+      ]
+    }
   }
 ]

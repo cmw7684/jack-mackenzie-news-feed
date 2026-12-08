@@ -6,13 +6,23 @@
     <atom:link href="https://cmw7684.github.io/jack-mackenzie-news-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily video news show for Jack and Mackenzie, presented by Dad.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 07 Dec 2026 06:12:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:22:37 +0000</lastBuildDate>
     <itunes:author>Chris Weeks</itunes:author>
     <itunes:image href="https://cmw7684.github.io/jack-mackenzie-news-feed/cover.jpg"/>
     <image><url>https://cmw7684.github.io/jack-mackenzie-news-feed/cover.jpg</url><title>Jack and Mackenzie News</title><link>https://cmw7684.github.io/jack-mackenzie-news-feed/</link></image>
     <itunes:category text="Kids &amp; Family"><itunes:category text="Education for Kids"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Jack and Mackenzie News - Tuesday 8 December</title>
+      <description>Seal pups at Donna Nook, the Roman Space Telescope's first pictures, Christmas Jumper Day, otters back in Seoul, Tianwen-2's asteroid sample, a tree moved in Richmond Park, On This Day: SpaceX Dragon (2010), Disney Countdown: the Tree of Life, and Cute Corner cheetah cubs and a baby hippo. Spellings: tries, flies, cries.</description>
+      <itunes:summary>Seal pups at Donna Nook, the Roman Space Telescope's first pictures, Christmas Jumper Day, otters back in Seoul, Tianwen-2's asteroid sample, a tree moved in Richmond Park, On This Day: SpaceX Dragon (2010), Disney Countdown: the Tree of Life, and Cute Corner cheetah cubs and a baby hippo. Spellings: tries, flies, cries.</itunes:summary>
+      <pubDate>Tue, 08 Dec 2026 06:22:37 +0000</pubDate>
+      <guid isPermaLink="false">jmnews-460ef85a58e3c4a7</guid>
+      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/f9af55f388e8c2631a2ff748cb978538.mp4?Expires=1797315660&amp;Signature=Fd2j8CrRKvwp1-6qgn8V9w8Hh4zwskqEhE2aBgBNRPgZMUsVN9D6q8812Z8cQH1BoVXujBy3NF6pE-b97FF5YM4wxWjlZFiZSqVi1KeEq8v8Y4RF9Afvpuq1fPeTtLa2vmmiau4NbCJVN5IHlmlcC3revy7DmI8yQpfkPzBkYy6gQ2JzEt1NnP9dY~6iiSBdyUXNu~FHqeiozJsqw2hVmDaxANBQW-nQcZBJkWCUHQwWUyEyZYXDy8tUuogAVY8z36ID7MVZ7jebb6x4YXtjlOHcEtCvOj5PlkAWZye5QR1g~edVxPoE3Palp5X8KCk7YmT9VVHumKN8auGGqs0ddg__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Jack and Mackenzie News - Monday 7 December</title>
       <description>Trafalgar Square Christmas tree, Geminid shooting stars, Taipei Zoo penguin parade, a hospital plan for England, water bears on Mars, a baby giraffe in Florida, On This Day: Apollo 17, Disney World Countdown, Cute Corner lion cubs and a baby sloth. Spellings: class, grass, its.</description>
