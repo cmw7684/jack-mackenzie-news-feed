@@ -224,5 +224,82 @@
         "beautiful"
       ]
     }
+  },
+  {
+    "date": "2026-12-09",
+    "stories": [
+      {
+        "segment": "news",
+        "for": "Mackenzie",
+        "summary": "Seven Shih-Tzu puppies (Bernie, Tilly, Hettie, Betsy, Harold, Sandy, Norman) cared for by Blue Cross Burford, Oxfordshire, all rehomed in time for Christmas",
+        "source": "https://www.manchestereveningnews.co.uk/news/uk-news/seven-adorable-puppies-cruelly-abandoned-35025226"
+      },
+      {
+        "segment": "news",
+        "for": "both",
+        "summary": "Government Ofsted reforms: no routine school inspections in the week before Christmas or SATs week (8 Dec)",
+        "source": "https://wisevoter.com/world/uk/2026/12/08/government-reforms-ofsted-school-inspections"
+      },
+      {
+        "segment": "news",
+        "for": "Jack",
+        "summary": "ESA/JAXA BepiColombo's two orbiters (MPO and Mio) separate at Mercury, 9-10 Dec 2026, after arriving in orbit 21 Nov",
+        "source": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury"
+      },
+      {
+        "segment": "news",
+        "for": "Mackenzie",
+        "summary": "Cincinnati Zoo's baby Maasai giraffe (born 16 Nov, mum Tessa) named Dolly (8 Dec)",
+        "source": "https://www.fox19.com/2026/12/08/cincinnati-zoo-announces-name-newborn-giraffe/"
+      },
+      {
+        "segment": "news",
+        "for": "Jack",
+        "summary": "Mitsubishi Electric's TOKUFASTbot Ver.2 sets Guinness record solving a puzzle cube in 0.081 seconds (announced 1 Dec)",
+        "source": "https://www.mitsubishielectric.com/en/pr/2026/1201_fa/"
+      },
+      {
+        "segment": "news",
+        "for": "Mackenzie",
+        "summary": "Whipsnade Zoo animal advent calendars: Hugo the rhino knocks over advent boxes, lemurs sniff out stocking treats, meerkats open 25 doors",
+        "source": "https://www.lutontoday.co.uk/news/whipsnade-zoo-animals-tuck-into-festive-advent-treats-9382820"
+      },
+      {
+        "segment": "cute_corner",
+        "for": "Mackenzie",
+        "summary": "Moto Moto, 1-year-old pygmy hippo at Emerald Coast Zoo, Florida, best friends with a giant Aldabra tortoise",
+        "source": "https://crestviewbulletin.com/emerald-coast-zoo-welcomes-new-arrivals-ahead-of-wild-christmas/"
+      },
+      {
+        "segment": "cute_corner",
+        "for": "Mackenzie",
+        "summary": "Three meerkat pups Pearl, Mayflower and Beagle born at Edinburgh Zoo",
+        "source": "https://news.stv.tv/east-central/three-meerkat-pups-born-at-edinburgh-zoo"
+      }
+    ],
+    "on_this_day": "Douglas Engelbart's 'Mother of All Demos' shows the first (wooden) computer mouse, San Francisco (9 December 1968)",
+    "disney_fact": "EPCOT's Spaceship Earth is a giant silver geodesic ball about 55 m (180 ft) tall with a 'time machine' ride inside, from cave paintings to the Moon landing",
+    "spellings": [
+      "carries",
+      "cities",
+      "studies"
+    ],
+    "spelling_list": {
+      "source": "Gmail 'Spellings' email of 7 Dec 2026",
+      "attachment": "Spellings_6C__Week_1.docx",
+      "list": [
+        "tries",
+        "flies",
+        "cries",
+        "carries",
+        "cities",
+        "studies",
+        "families",
+        "plant",
+        "grass",
+        "fast",
+        "beautiful"
+      ]
+    }
   }
 ]

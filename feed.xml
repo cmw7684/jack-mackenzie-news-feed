@@ -6,13 +6,23 @@
     <atom:link href="https://cmw7684.github.io/jack-mackenzie-news-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily video news show for Jack and Mackenzie, presented by Dad.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 06:22:37 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:17:15 +0000</lastBuildDate>
     <itunes:author>Chris Weeks</itunes:author>
     <itunes:image href="https://cmw7684.github.io/jack-mackenzie-news-feed/cover.jpg"/>
     <image><url>https://cmw7684.github.io/jack-mackenzie-news-feed/cover.jpg</url><title>Jack and Mackenzie News</title><link>https://cmw7684.github.io/jack-mackenzie-news-feed/</link></image>
     <itunes:category text="Kids &amp; Family"><itunes:category text="Education for Kids"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Jack and Mackenzie News - Wednesday 9 December</title>
+      <description>Puppies find Christmas homes, no school inspections before Christmas, BepiColombo splits in two at Mercury, Dolly the baby giraffe, a record-breaking puzzle-cube robot, Whipsnade's animal advent calendars, On This Day: the first computer mouse (1968), Disney Countdown: EPCOT's Spaceship Earth, Cute Corner: Moto Moto the hippo and Edinburgh's meerkat pups. Spellings: carries, cities, studies.</description>
+      <itunes:summary>Puppies find Christmas homes, no school inspections before Christmas, BepiColombo splits in two at Mercury, Dolly the baby giraffe, a record-breaking puzzle-cube robot, Whipsnade's animal advent calendars, On This Day: the first computer mouse (1968), Disney Countdown: EPCOT's Spaceship Earth, Cute Corner: Moto Moto the hippo and Edinburgh's meerkat pups. Spellings: carries, cities, studies.</itunes:summary>
+      <pubDate>Wed, 09 Dec 2026 06:17:15 +0000</pubDate>
+      <guid isPermaLink="false">jmnews-e221d84957ce2008</guid>
+      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/2892113f4f0635075b0dbeee1cf203cc.mp4?Expires=1797465600&amp;Signature=XBoZx1IGFXyJIXF0eFgGwgL29y1aAKtEfdarNOdnXUGHdyFgO~HwJ-Boe8Ce1HyxUOwVaeRyU7h~alaFOQcXzce0sIbesZQByw8VdlYQhNXrlyNeqHE0fKjxc6j974e8mXEmVzFb5ISz4P9Xt~w9nlk5vvuxUzbhwk~Xy~x6mR-ypu1zIuwfQZASBNvPPmrys~2m~~zuMo0dHglXhCoL1q9jsSxThi3HQIdW8yZsm7f3e0XFzsq2GZETWn1XdB07Gp46lMe9OQ1k7R-Tc10EwUZJPY5HvVbDxc0k7tZik80q84evtMYZnD-W7ixQIJajbDZFIqW1wtJxW4K4eTwmNw__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Jack and Mackenzie News - Tuesday 8 December</title>
       <description>Seal pups at Donna Nook, the Roman Space Telescope's first pictures, Christmas Jumper Day, otters back in Seoul, Tianwen-2's asteroid sample, a tree moved in Richmond Park, On This Day: SpaceX Dragon (2010), Disney Countdown: the Tree of Life, and Cute Corner cheetah cubs and a baby hippo. Spellings: tries, flies, cries.</description>
