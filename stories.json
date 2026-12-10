@@ -301,5 +301,76 @@
         "beautiful"
       ]
     }
+  },
+  {
+    "date": "2026-12-10",
+    "stories": [
+      {
+        "segment": "news",
+        "for": "both",
+        "summary": "London weather: wet and windy Thu 10 Dec, much colder Fri 11 Dec, widespread frost possible overnight into Sat",
+        "source": "https://uk.news.yahoo.com/london-weather-takes-cold-turn-050000504.html"
+      },
+      {
+        "segment": "news",
+        "for": "Jack",
+        "summary": "AMNH study (PNAS, 7 Dec): Velociraptor fossils from Mongolia's Gobi Desert are really four species, incl. V. galtuul, V. djadokhtari and new genus Pterolestes fenex ('feather thief')",
+        "source": "https://www.eurekalert.org/news-releases/1154783"
+      },
+      {
+        "segment": "news",
+        "for": "Mackenzie",
+        "summary": "About 150 corgis in Christmas jumpers and antlers parade through London past Hyde Park to Buckingham Palace (9th annual corgi parade, Sat 5 Dec)",
+        "source": "https://euroweeklynews.com/2026/12/06/oh-come-all-ye-corgis-150-festive-pooches-parade-through-london-in-adorable-tribute-to-the-late-queen/"
+      },
+      {
+        "segment": "news",
+        "for": "Jack",
+        "summary": "Champions League: Arsenal 2-4 Real Madrid at the Emirates (9 Dec); Mbappe 2, Bellingham, Diomande; Madrid first into round of 16",
+        "source": "https://www.uefa.com/uefachampionsleague/news/02ac-2244b9dcbe25-4147e55a5c4c-1000--champions-league-highlights-and-round-up-real-madrid-win/"
+      },
+      {
+        "segment": "news",
+        "for": "Mackenzie",
+        "summary": "Polar bear triplets born 28 Nov to mum Nuno at Scandinavian Wildlife Park, Denmark",
+        "source": "https://thegoodnewsbrief.com/stories/polar-bear-triplets-born-at-danish-wildlife-park-13b1d"
+      },
+      {
+        "segment": "cute_corner",
+        "for": "Mackenzie",
+        "summary": "Critically endangered Alaotran gentle lemur baby born to first-time mum Asara at Bristol Zoo Project",
+        "source": "https://britbrief.co.uk/environment/wildlife/critically-endangered-baby-lemur-born-at-bristol-zoo-project.html"
+      },
+      {
+        "segment": "cute_corner",
+        "for": "Mackenzie",
+        "summary": "Koalas return to Pooh Corner Reserve, Brisbane (0 to 25+ koalas, mums raising joeys; female Aiko released early Dec)",
+        "source": "https://abc.net.au/news/2026-12-07/koala-resurgence-in-brisbane-bushland/107461098"
+      }
+    ],
+    "on_this_day": "First Nobel Prizes awarded (10 December 1901), incl. Wilhelm Roentgen for X-rays",
+    "disney_fact": "Christmas at Disney World: nightly snowfall at Disney Springs Town Center, and Animal Kingdom's Merry Menagerie puppets of penguins, reindeer, foxes and polar bears",
+    "spellings": [
+      "families",
+      "plant",
+      "grass"
+    ],
+    "spelling_list": {
+      "source": "Gmail 'Spellings' email of 7 Dec 2026",
+      "attachment": "Spellings_6C__Week_1.docx",
+      "list": [
+        "tries",
+        "flies",
+        "cries",
+        "carries",
+        "cities",
+        "studies",
+        "families",
+        "plant",
+        "grass",
+        "fast",
+        "beautiful"
+      ]
+    }
   }
 ]

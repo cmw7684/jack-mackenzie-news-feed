@@ -6,13 +6,23 @@
     <atom:link href="https://cmw7684.github.io/jack-mackenzie-news-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily video news show for Jack and Mackenzie, presented by Dad.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:17:15 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:17:06 +0000</lastBuildDate>
     <itunes:author>Chris Weeks</itunes:author>
     <itunes:image href="https://cmw7684.github.io/jack-mackenzie-news-feed/cover.jpg"/>
     <image><url>https://cmw7684.github.io/jack-mackenzie-news-feed/cover.jpg</url><title>Jack and Mackenzie News</title><link>https://cmw7684.github.io/jack-mackenzie-news-feed/</link></image>
     <itunes:category text="Kids &amp; Family"><itunes:category text="Education for Kids"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Jack and Mackenzie News - Thursday 10 December</title>
+      <description>Today: a cold, frosty weather turn, Velociraptor turns out to be four dinosaurs, 150 corgis in Christmas jumpers, Arsenal v Real Madrid, polar bear triplets, On This Day: the first Nobel Prizes, Disney World Countdown: Christmas snow in Florida, and Cute Corner: a baby gentle lemur and koalas at Pooh Corner. Spellings: families, plant, grass.</description>
+      <itunes:summary>Today: a cold, frosty weather turn, Velociraptor turns out to be four dinosaurs, 150 corgis in Christmas jumpers, Arsenal v Real Madrid, polar bear triplets, On This Day: the first Nobel Prizes, Disney World Countdown: Christmas snow in Florida, and Cute Corner: a baby gentle lemur and koalas at Pooh Corner. Spellings: families, plant, grass.</itunes:summary>
+      <pubDate>Thu, 10 Dec 2026 06:17:06 +0000</pubDate>
+      <guid isPermaLink="false">jmnews-052ca97dbf82c651</guid>
+      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/a7e3752821aa182fe33b9879a9c3ef28.mp4?Expires=1797552000&amp;Signature=SK6NcG2GIQsQGMZxMoAJrq6GyJ49e4nB1Rq5ZLddkaUXQA5jEGPvFb31rhE2RzVRVAsid0Y1Ifd-i0OW29l3wGq0OLCuaPiRGYGAMWZiCr4o5Bj1vMbtOzSd2xJbOuG5ELrTSEyyfleToFgDuvkNKzeo-Pk0KLa3Xd2JQOquN~Y6MN4sZIY7Rkgwr7EheGMHmwJ5-PQldaEib6WdSclcZjPTflPTrnBVa2BzIFm8Ueld6JZExMEGIIYPnyJAg0Q8AGAsC3cMZzq5DjrGrtT066SC9sW4C1P8MiAkRV5FhGyEqKgUNq0tXBykO458gs5dPLtkb4p3SSVoB2443kiqhg__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Jack and Mackenzie News - Wednesday 9 December</title>
       <description>Puppies find Christmas homes, no school inspections before Christmas, BepiColombo splits in two at Mercury, Dolly the baby giraffe, a record-breaking puzzle-cube robot, Whipsnade's animal advent calendars, On This Day: the first computer mouse (1968), Disney Countdown: EPCOT's Spaceship Earth, Cute Corner: Moto Moto the hippo and Edinburgh's meerkat pups. Spellings: carries, cities, studies.</description>
