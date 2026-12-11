@@ -6,13 +6,23 @@
     <atom:link href="https://cmw7684.github.io/jack-mackenzie-news-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily video news show for Jack and Mackenzie, presented by Dad.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 10 Dec 2026 06:17:06 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:14:23 +0000</lastBuildDate>
     <itunes:author>Chris Weeks</itunes:author>
     <itunes:image href="https://cmw7684.github.io/jack-mackenzie-news-feed/cover.jpg"/>
     <image><url>https://cmw7684.github.io/jack-mackenzie-news-feed/cover.jpg</url><title>Jack and Mackenzie News</title><link>https://cmw7684.github.io/jack-mackenzie-news-feed/</link></image>
     <itunes:category text="Kids &amp; Family"><itunes:category text="Education for Kids"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Jack and Mackenzie News - Friday 11 December</title>
+      <description>Natural History Museum's first children's gallery, baby zebra Cosmo, Hera the self-steering spacecraft, sloth rope bridges in Costa Rica, the World Darts Championship, the world's biggest animal bridge, On This Day: UNICEF at 80, Disney World Countdown: the monorail, Cute Corner: baby capybara and baby Komodo dragons. Spellings: fast, beautiful, tries.</description>
+      <itunes:summary>Natural History Museum's first children's gallery, baby zebra Cosmo, Hera the self-steering spacecraft, sloth rope bridges in Costa Rica, the World Darts Championship, the world's biggest animal bridge, On This Day: UNICEF at 80, Disney World Countdown: the monorail, Cute Corner: baby capybara and baby Komodo dragons. Spellings: fast, beautiful, tries.</itunes:summary>
+      <pubDate>Fri, 11 Dec 2026 06:14:23 +0000</pubDate>
+      <guid isPermaLink="false">jmnews-d6330f7b28b0b126</guid>
+      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/c9d1adb0546690c8e00fbab652d99f70.mp4?Expires=1797638400&amp;Signature=TMIaVcQkHjyxahe7QIEn3y9e0ot9EobTmk1a8X6xJIYlY3mTsENObAdprY9QhrE2vWVHqMv~Y~8L6w58M79ech6U2jq8-rES6SOkMVLdQNiPJ9R6tV-sP1-eb9jaOS2OBO~CA4WPGOicxpLjZlRuxGVwnJbaPSpqmXlrsJGXi8r-uraGKJJf3lApt56TeirNdCwn8Vsgy13ds9VGnFP1qmuNxA6cwqIpWdwsnE~~~40ekbKckBVKKOYrzT~qY6xYCTeoHhR3DzZTQObJ7r2o8sddgo5gtQQcEXSN9EDMAmlutSQXpxxoqP4SLENSbScxpCOaXBo4dOFt8-MtA1O8yw__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Jack and Mackenzie News - Thursday 10 December</title>
       <description>Today: a cold, frosty weather turn, Velociraptor turns out to be four dinosaurs, 150 corgis in Christmas jumpers, Arsenal v Real Madrid, polar bear triplets, On This Day: the first Nobel Prizes, Disney World Countdown: Christmas snow in Florida, and Cute Corner: a baby gentle lemur and koalas at Pooh Corner. Spellings: families, plant, grass.</description>

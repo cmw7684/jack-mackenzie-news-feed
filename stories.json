@@ -372,5 +372,82 @@
         "beautiful"
       ]
     }
+  },
+  {
+    "date": "2026-12-11",
+    "stories": [
+      {
+        "segment": "news",
+        "for": "both",
+        "summary": "Natural History Museum, London: first-ever children's gallery to open in 2027 (Clore Duffield Foundation £5m), new dinosaur gallery in 2030 (NHM150, announced 8 Dec)",
+        "source": "https://blooloop.com/news/natural-history-museum-childrens-gallery"
+      },
+      {
+        "segment": "news",
+        "for": "Mackenzie",
+        "summary": "Zebra foal Cosmo born 28 Nov at Oklahoma City Zoo to parents Nebula and Mars (space-name tradition)",
+        "source": "https://www.news9.com/oklahoma-city-news/oklahoma-city-zoo-zebra-foal-cosmo"
+      },
+      {
+        "segment": "news",
+        "for": "Jack",
+        "summary": "ESA's Hera spacecraft makes first autonomous course-change manoeuvres at asteroids Didymos and Dimorphos, using cameras and star tracker (reported 9-10 Dec)",
+        "source": "https://orbital-wire.com/agency-program-news/esa-hera-autonomous-deep-space-course-correction/"
+      },
+      {
+        "segment": "news",
+        "for": "Mackenzie",
+        "summary": "Sloth Conservation Foundation's ~410 rope bridges in Costa Rica help sloths and monkeys cross roads; 22,000+ crossings on camera",
+        "source": "https://ticotimes.net/2026/12/05/costa-rica-sloth-bridge-holiday-gift"
+      },
+      {
+        "segment": "news",
+        "for": "Jack",
+        "summary": "PDC World Darts Championship starts Fri 11 Dec in Alexandra Palace's Great Hall for first time; 128 players, final 3 Jan; Luke Littler going for third title in a row",
+        "source": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-world-darts-championship-preview-littler-eyes-third-title-in-new-great-hall/SYtP4cbf/"
+      },
+      {
+        "segment": "news",
+        "for": "both",
+        "summary": "Wallis Annenberg Wildlife Crossing over US-101 at Agoura Hills, near Los Angeles, opens as world's largest wildlife crossing (2 Dec)",
+        "source": "https://www.euronews.com/2026/12/02/worlds-largest-wildlife-crossing-opens-in-california"
+      },
+      {
+        "segment": "cute_corner",
+        "for": "Mackenzie",
+        "summary": "Blackpool Zoo: baby capybara born to mum Potato and dad Kronk; red panda Kelin arrives as companion for Alina",
+        "source": "https://www.blackpoolgazette.co.uk/news/blackpool-zoo-welcomes-two-super-cute-new-arrivals-9490190"
+      },
+      {
+        "segment": "cute_corner",
+        "for": "Mackenzie",
+        "summary": "Zoo Miami, Florida: 11 baby Komodo dragons hatched (in September), healthy, on display when larger",
+        "source": "https://wsvn.com/news/local/miami-dade/komodo-dragons-hatched-zoo-miami/"
+      }
+    ],
+    "on_this_day": "UNICEF established by the UN General Assembly (11 December 1946), 80 years ago",
+    "disney_fact": "Walt Disney World Monorail: 12 trains, each with its own coloured stripe (e.g. red, blue, green, orange, yellow, teal), on about 14.7 miles (nearly 15 miles) of track",
+    "spellings": [
+      "fast",
+      "beautiful",
+      "tries"
+    ],
+    "spelling_list": {
+      "source": "Gmail 'Spellings' email of 7 Dec 2026",
+      "attachment": "Spellings_6C__Week_1.docx",
+      "list": [
+        "tries",
+        "flies",
+        "cries",
+        "carries",
+        "cities",
+        "studies",
+        "families",
+        "plant",
+        "grass",
+        "fast",
+        "beautiful"
+      ]
+    }
   }
 ]
