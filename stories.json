@@ -449,5 +449,89 @@
         "beautiful"
       ]
     }
+  },
+  {
+    "date": "2026-12-29",
+    "stories": [
+      {
+        "segment": "news",
+        "for": "both",
+        "summary": "Met Office: windy Tue 29 Dec, colder from Wed 30 Dec, wintry showers with snow possible on New Year's Eve over northern hills, low parts of Scotland and high ground of south Wales",
+        "source": "https://www.aol.co.uk/articles/cold-end-2026-expected-uk-130915000.html"
+      },
+      {
+        "segment": "news",
+        "for": "Jack",
+        "summary": "ISS emergency spacewalks (Anil Menon and Joshua Kutryk, from Christmas Eve) replace failed ammonia coolant pump using improvised tools to free stuck clamp; third spacewalk Tue 29 Dec to reconnect pipes",
+        "source": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/"
+      },
+      {
+        "segment": "news",
+        "for": "Mackenzie",
+        "summary": "London Zoo okapi calf Tai born 11 Dec 2026 to mum Oni, first okapi born there since 2020, named after a former zoo vet",
+        "source": "https://www.homenewshere.com/national/features/article_c1465ad5-2a36-5429-80af-79906bcfbef3.html"
+      },
+      {
+        "segment": "news",
+        "for": "Jack",
+        "summary": "SpaceX Starship Flight 16: Version 3 Super Heavy booster (B23) caught 21 Dec and Ship 43 caught by tower 'chopsticks' 22 Dec after 14 orbits; first full recovery of an orbital rocket",
+        "source": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/"
+      },
+      {
+        "segment": "news",
+        "for": "Mackenzie",
+        "summary": "London Zoo Christmas presents: Asiatic lion Syannii and mum Arya tear open scented boxes; Humboldt penguins get boxes of fish",
+        "source": "https://discover.swns.com/2026/12/lions-and-penguins-tear-open-their-christmas-presents-at-london-zoo/"
+      },
+      {
+        "segment": "news",
+        "for": "Jack",
+        "summary": "PDC World Darts Championship, Alexandra Palace: Martin Schindler hits a nine-dart finish v Krzysztof Ratajski (27 Dec), 17th in World Championship history, wins 4-2",
+        "source": "https://www.sportinglife.com/darts/news/darts-results-martin-schindler-hits-a-nine-dart-finish-at-the-pdc-world-darts-championship-against-krzysztof-ratajski/236276",
+        "follow_up": true
+      },
+      {
+        "segment": "news",
+        "for": "Mackenzie",
+        "summary": "Zoo Atlanta Panda Cam goes live (28 Dec) for new giant panda pair Ping Ping and Fu Shuang",
+        "source": "https://atlantanewsfirst.com/2026/12/28/live-zoo-atlantas-panda-cam-goes-online"
+      },
+      {
+        "segment": "cute_corner",
+        "for": "Mackenzie",
+        "summary": "Metro Richmond Zoo, Virginia: male pygmy hippo calf born 21 Dec to Iris and Corwin, 13 lb, little brother for Poppy, not yet named",
+        "source": "https://metrorichmondzoo.com/newsroom/pygmy-hippo-poppy-gets-a-baby-brother-for-christmas/"
+      },
+      {
+        "segment": "cute_corner",
+        "for": "Mackenzie",
+        "summary": "Lincoln Children's Zoo, Nebraska: female Matschie's tree kangaroo joey born, zoo now has five tree kangaroos (announced 21 Dec)",
+        "source": "https://www.1011now.com/video/2026/12/22/lincoln-childrens-zoo-announces-birth-matschies-tree-kangaroo-joey/"
+      }
+    ],
+    "on_this_day": "Yuri Romanenko lands (Soyuz TM-3) after record 326-day stay on Mir (29 December 1987)",
+    "disney_fact": "",
+    "spellings": [
+      "flies",
+      "cries",
+      "carries"
+    ],
+    "spelling_list": {
+      "source": "Gmail 'Spellings' email of 7 Dec 2026",
+      "attachment": "Spellings_6C__Week_1.docx",
+      "list": [
+        "tries",
+        "flies",
+        "cries",
+        "carries",
+        "cities",
+        "studies",
+        "families",
+        "plant",
+        "grass",
+        "fast",
+        "beautiful"
+      ]
+    }
   }
 ]
