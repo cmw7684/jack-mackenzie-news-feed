@@ -6,13 +6,23 @@
     <atom:link href="https://cmw7684.github.io/jack-mackenzie-news-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily video news show for Jack and Mackenzie, presented by Dad.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:10:53 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:10:44 +0000</lastBuildDate>
     <itunes:author>Chris Weeks</itunes:author>
     <itunes:image href="https://cmw7684.github.io/jack-mackenzie-news-feed/cover.jpg"/>
     <image><url>https://cmw7684.github.io/jack-mackenzie-news-feed/cover.jpg</url><title>Jack and Mackenzie News</title><link>https://cmw7684.github.io/jack-mackenzie-news-feed/</link></image>
     <itunes:category text="Kids &amp; Family"><itunes:category text="Education for Kids"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Jack and Mackenzie News - Wednesday 30 December</title>
+      <description>Edinburgh's Hogmanay torchlight procession, Hertfordshire Zoo's penguin chicks Mariah and Carey, NASA's Christmas-shaped space pictures, ZooTampa's baby giraffe, Luke Littler into the darts quarter-finals, the first coyote across the giant wildlife bridge, London's New Year fireworks, On This Day: Cassini flies past Jupiter (2000), and Cute Corner with elephant seal pup Thigmo and a baby silvery gibbon. Spellings: cities, studies, families.</description>
+      <itunes:summary>Edinburgh's Hogmanay torchlight procession, Hertfordshire Zoo's penguin chicks Mariah and Carey, NASA's Christmas-shaped space pictures, ZooTampa's baby giraffe, Luke Littler into the darts quarter-finals, the first coyote across the giant wildlife bridge, London's New Year fireworks, On This Day: Cassini flies past Jupiter (2000), and Cute Corner with elephant seal pup Thigmo and a baby silvery gibbon. Spellings: cities, studies, families.</itunes:summary>
+      <pubDate>Wed, 30 Dec 2026 06:10:44 +0000</pubDate>
+      <guid isPermaLink="false">jmnews-9d71c844aa45a8fe</guid>
+      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/cfa6343980504ffed659cd1e21d54dd1.mp4?Expires=1799280000&amp;Signature=JRsUfdaoP40~Cot9TW5zuhDdD7ULBWdlqNc8utS5JU7BUiK2jjOvXS4kq39llvqfklQsCEM4l1tXh~NMaJSmGsnRW-qUYmlq72wvJWg0PRetvVKBbOxk7R5PEXpIqQ-K~nU-S9w38MrZr41sBWzp7znTiqCmqBoa45RA-qYYy3SZLH1o059xK-AtVzZ4OIfbibmDTY85asWf7K5uI7Mneu4RJskok3zBMvhRrpyEuiV84Wx4Va7ZhzyQlqEwuyGmQyrwXRBL79zDH0Em6POCpi5qNbRmB97Khw4PCX7FCUFtpek5nPZYXp40qdmBILerVJtuN73OrSmbEvMv1yb9zg__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Jack and Mackenzie News - Tuesday 29 December</title>
       <description>Snow on the way for New Year's Eve, astronauts fix the space station, baby okapi Tai at London Zoo, Starship's double catch, zoo Christmas presents, a perfect nine-darter, Zoo Atlanta's Panda Cam, On This Day: Yuri Romanenko's 326 days in space, and Cute Corner: a baby pygmy hippo and a tree kangaroo joey. Spellings: flies, cries, carries.</description>

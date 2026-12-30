@@ -533,5 +533,89 @@
         "beautiful"
       ]
     }
+  },
+  {
+    "date": "2026-12-30",
+    "stories": [
+      {
+        "segment": "news",
+        "for": "both",
+        "summary": "Edinburgh's Hogmanay Torchlight Procession (Tue 29 Dec): 15,000 torch bearers, Massed Pipes & Drums and Shetland Up Helly Aa' Vikings lead a 'river of fire' through the Old Town",
+        "source": "https://edwinterfest.com/whats-on/torchlight-procession"
+      },
+      {
+        "segment": "news",
+        "for": "Mackenzie",
+        "summary": "Hertfordshire Zoo: two African penguin chicks named Mariah and Carey hatch (parents Akiki and Temba), the zoo's 5th and 6th chicks this year",
+        "source": "https://discover.swns.com/2026/12/penguin-chicks-named-mariah-and-carey-hatch-just-in-time-for-christmas/"
+      },
+      {
+        "segment": "news",
+        "for": "Jack",
+        "summary": "NASA Chandra X-ray Observatory holiday images: 'Christmas Tree' cluster NGC 2264, 'Rudolph' (Heart Nebula area), 'Icicle' (Orion A) and 'Snow Angel' Sharpless 2-106",
+        "source": "https://petapixel.com/2026/12/20/chandra-x-ray-telescope-finds-a-cosmic-christmas-tree-and-rudolph-in-space/"
+      },
+      {
+        "segment": "news",
+        "for": "Mackenzie",
+        "summary": "ZooTampa at Lowry Park, Florida: first Masai giraffe calf, a boy (6 ft 1 in) born mid-December to first-time parents Lilleeanne and Sekani, not yet named",
+        "source": "https://www.axios.com/local/tampa-bay/2026/12/22/zoo-tampa-lowry-park-baby-giraffe"
+      },
+      {
+        "segment": "news",
+        "for": "Jack",
+        "summary": "PDC World Darts Championship, Alexandra Palace: Luke Littler beats Cor Dekker (Norway) 4-1 in the last 16 (29 Dec) to reach the quarter-finals",
+        "source": "https://www.vavel.com/en/more-sport/2026/12/29/1285425-luke-littler-vs-cor-dekker-live-sets-180s-and-world-darts-championship-updates.html"
+      },
+      {
+        "segment": "news",
+        "for": "both",
+        "summary": "FOLLOW-UP to 11 Dec: Wallis Annenberg Wildlife Crossing (US-101, Agoura Hills) records its first end-to-end crossing, a coyote on 9 Dec; mule deer and a raccoon also seen",
+        "source": "https://www.sierraclub.org/angeles/blog/2026/12/national-park-service-documents-first-end-end-wildlife-movement-across-wallis",
+        "follow_up": true
+      },
+      {
+        "segment": "news",
+        "for": "both",
+        "summary": "London New Year's Eve fireworks on 31 Dec 2026 by the London Eye after Big Ben's midnight bongs, live on BBC One",
+        "source": "https://www.visitlondon.com/things-to-do/event/27002385-london-new-year-s-eve-fireworks"
+      },
+      {
+        "segment": "cute_corner",
+        "for": "Mackenzie",
+        "summary": "Piedras Blancas, San Luis Obispo County, California: first elephant seal pup of the season, Thigmo, born 9 Dec; 5,000+ pups expected by February",
+        "source": "https://www.yahoo.com/news/science/articles/first-elephant-seal-pup-born-181013885.html"
+      },
+      {
+        "segment": "cute_corner",
+        "for": "Mackenzie",
+        "summary": "Twycross Zoo: silvery gibbon baby born 11 Dec, born pink with silver fur after about two weeks",
+        "source": "https://qazinform.com/news/from-a-baby-pygmy-hippo-to-an-african-unicorn-meet-decembers-cutest-arrivals-b8a6b3"
+      }
+    ],
+    "on_this_day": "Cassini makes its closest approach to Jupiter and uses its gravity to slingshot towards Saturn (30 December 2000)",
+    "disney_fact": "",
+    "spellings": [
+      "cities",
+      "studies",
+      "families"
+    ],
+    "spelling_list": {
+      "source": "Gmail 'Spellings' email of 7 Dec 2026",
+      "attachment": "Spellings_6C__Week_1.docx",
+      "list": [
+        "tries",
+        "flies",
+        "cries",
+        "carries",
+        "cities",
+        "studies",
+        "families",
+        "plant",
+        "grass",
+        "fast",
+        "beautiful"
+      ]
+    }
   }
 ]
