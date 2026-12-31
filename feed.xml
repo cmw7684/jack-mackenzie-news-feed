@@ -6,13 +6,23 @@
     <atom:link href="https://cmw7684.github.io/jack-mackenzie-news-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily video news show for Jack and Mackenzie, presented by Dad.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 30 Dec 2026 06:10:44 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:12:17 +0000</lastBuildDate>
     <itunes:author>Chris Weeks</itunes:author>
     <itunes:image href="https://cmw7684.github.io/jack-mackenzie-news-feed/cover.jpg"/>
     <image><url>https://cmw7684.github.io/jack-mackenzie-news-feed/cover.jpg</url><title>Jack and Mackenzie News</title><link>https://cmw7684.github.io/jack-mackenzie-news-feed/</link></image>
     <itunes:category text="Kids &amp; Family"><itunes:category text="Education for Kids"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Jack and Mackenzie News - Thursday 31 December</title>
+      <description>New Year Honours for Nick Park, a baby gorilla at Zoo Atlanta, Solar Orbiter's Christmas Eve Venus flyby, the first place to reach 2027, Arsenal and Liverpool wins, a fostered penguin chick, Big Ben on the radio in 1923, plus otter pups and the baby pygmy hippo's debut. Spellings: plant, grass, fast.</description>
+      <itunes:summary>New Year Honours for Nick Park, a baby gorilla at Zoo Atlanta, Solar Orbiter's Christmas Eve Venus flyby, the first place to reach 2027, Arsenal and Liverpool wins, a fostered penguin chick, Big Ben on the radio in 1923, plus otter pups and the baby pygmy hippo's debut. Spellings: plant, grass, fast.</itunes:summary>
+      <pubDate>Thu, 31 Dec 2026 06:12:17 +0000</pubDate>
+      <guid isPermaLink="false">jmnews-e130f6e52c097657</guid>
+      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/b919f7472c385510b88ad64e707cda39.mp4?Expires=1799366400&amp;Signature=DQhXZ6PrQz72MUfG4jKyaw9eC3Bz7ZeEqkRRfSSHWc6h-lQyjoRB99yqFhc89C0BNTJX5LmGzeXMF62QKSpSKj2-NpGo3QV2f-eyDl55febZn3UKR6EeMLRMDiLhZbBYBKtngCRtgIs19J8A-rPyA7~~MXEa5qNpHpS8mQ-qqZRE6lOR9w-AM5U4yspbZZovmoYKme9K08Xli6AEnM91T5eW~kLswtZaJM-KXigZ~TBGzf5RsjoRDssL~UHepARMHeT0wE79V8mL6xgE~wQQpLbbIVvpjjofmIAO1WFdygL9WRtp0yx~-ef1Mzt3bYsWnbxEHlPLHm~GjLItU7~Svg__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Jack and Mackenzie News - Wednesday 30 December</title>
       <description>Edinburgh's Hogmanay torchlight procession, Hertfordshire Zoo's penguin chicks Mariah and Carey, NASA's Christmas-shaped space pictures, ZooTampa's baby giraffe, Luke Littler into the darts quarter-finals, the first coyote across the giant wildlife bridge, London's New Year fireworks, On This Day: Cassini flies past Jupiter (2000), and Cute Corner with elephant seal pup Thigmo and a baby silvery gibbon. Spellings: cities, studies, families.</description>

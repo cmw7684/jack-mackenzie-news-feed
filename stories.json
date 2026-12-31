@@ -617,5 +617,83 @@
         "beautiful"
       ]
     }
+  },
+  {
+    "date": "2026-12-31",
+    "stories": [
+      {
+        "segment": "news",
+        "for": "both",
+        "summary": "New Year Honours 2027 (announced 30 Dec): Wallace and Gromit creator Nick Park knighted for services to animation; children's author Frank Cottrell-Boyce made CBE",
+        "source": "https://www.hellomagazine.com/royalty/943723/king-charles-2027-new-year-honours-list/"
+      },
+      {
+        "segment": "news",
+        "for": "Mackenzie",
+        "summary": "Zoo Atlanta: western lowland gorilla baby born 23 Dec to mum Lulu and silverback dad Taz, zoo's 27th gorilla birth",
+        "source": "https://wsbtv.com/news/local/atlanta/zoo-atlanta-welcomes-new-infant-western-lowland-gorilla/M2VXCT3YMBEAJEB2A34DLPHLXE"
+      },
+      {
+        "segment": "news",
+        "for": "Jack",
+        "summary": "ESA Solar Orbiter's fifth Venus flyby on Christmas Eve (24 Dec, ~950 km), gravity assist tilts orbit from 17 to 24 degrees for better view of Sun's poles",
+        "source": "https://www.esa.int/articles/about-us/directorates/operations/solar-orbiter-gets-a-christmas-boost-from-venus"
+      },
+      {
+        "segment": "news",
+        "for": "both",
+        "summary": "Time zones on New Year's Eve: Kiritimati (Kiribati) first to reach 2027 at 10:00 GMT on 31 Dec; American Samoa and Niue last, 11:00 GMT on 1 Jan",
+        "source": "https://www.khaleejtimes.com/world/new-year-2027-countries-time-zones-which-will-celebrate-first-uae-time"
+      },
+      {
+        "segment": "news",
+        "for": "Jack",
+        "summary": "Premier League 30 Dec: Arsenal 2-1 Fulham, now six points clear at top; Liverpool come back from 2-0 down to beat Aston Villa 5-2",
+        "source": "https://www.ksat.com/sports/2026/12/30/man-united-wins-again-arsenal-extends-lead-at-top-of-the-premier-league-liverpool-victorious/"
+      },
+      {
+        "segment": "news",
+        "for": "Mackenzie",
+        "summary": "Kansas City Zoo & Aquarium: gentoo penguin chick hatched 1 Dec, fostered by experienced penguin pair Popeye and Amelia, not yet named",
+        "source": "https://www.kmbc.com/article/kansas-city-penguin-chick-zoo/74744349"
+      },
+      {
+        "segment": "cute_corner",
+        "for": "Mackenzie",
+        "summary": "North Carolina Aquarium at Fort Fisher: otter pups squabble over a favourite seashell, aquarium jokes about a 'shell theft ring'",
+        "source": "https://wcti12.com/news/local/otter-pups-at-nc-aquarium-at-fort-fisher-squabble-over-a-favorite-shell"
+      },
+      {
+        "segment": "cute_corner",
+        "for": "Mackenzie",
+        "summary": "FOLLOW-UP to 29 Dec: Metro Richmond Zoo, Virginia, male pygmy hippo calf (born 21 Dec to Iris and Corwin) makes public debut 29 Dec; name suggestions open until 31 Dec",
+        "source": "https://abcnews.com/GMA/Living/new-baby-pygmy-hippo-makes-public-debut-metro/story?id=139244455",
+        "follow_up": true
+      }
+    ],
+    "on_this_day": "Big Ben's chimes broadcast on the radio for the first time, to welcome the New Year (31 December 1923)",
+    "disney_fact": "",
+    "spellings": [
+      "plant",
+      "grass",
+      "fast"
+    ],
+    "spelling_list": {
+      "source": "Gmail 'Spellings' email of 7 Dec 2026",
+      "attachment": "Spellings_6C__Week_1.docx",
+      "list": [
+        "tries",
+        "flies",
+        "cries",
+        "carries",
+        "cities",
+        "studies",
+        "families",
+        "plant",
+        "grass",
+        "fast",
+        "beautiful"
+      ]
+    }
   }
 ]
