@@ -6,13 +6,23 @@
     <atom:link href="https://cmw7684.github.io/jack-mackenzie-news-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily video news show for Jack and Mackenzie, presented by Dad.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:12:17 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:11:36 +0000</lastBuildDate>
     <itunes:author>Chris Weeks</itunes:author>
     <itunes:image href="https://cmw7684.github.io/jack-mackenzie-news-feed/cover.jpg"/>
     <image><url>https://cmw7684.github.io/jack-mackenzie-news-feed/cover.jpg</url><title>Jack and Mackenzie News</title><link>https://cmw7684.github.io/jack-mackenzie-news-feed/</link></image>
     <itunes:category text="Kids &amp; Family"><itunes:category text="Education for Kids"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Jack and Mackenzie News - Friday 1 January</title>
+      <description>Happy New Year! London's record fireworks and Spain's lucky grapes, Storm Eric brings snow to the hills, a total solar eclipse and big sport coming in 2027, a tiny blue octopus, The Week in a Minute, and Cute Corner's 'chaos potato' hyraxes. Spellings: beautiful, tries, flies.</description>
+      <itunes:summary>Happy New Year! London's record fireworks and Spain's lucky grapes, Storm Eric brings snow to the hills, a total solar eclipse and big sport coming in 2027, a tiny blue octopus, The Week in a Minute, and Cute Corner's 'chaos potato' hyraxes. Spellings: beautiful, tries, flies.</itunes:summary>
+      <pubDate>Fri, 01 Jan 2027 06:11:36 +0000</pubDate>
+      <guid isPermaLink="false">jmnews-0e3384e9ce01b0ee</guid>
+      <enclosure url="https://files2.heygen.ai/movio/video/cc7f5b42db0ca7e65e9a03f68c132ba3/9cb4217651ff4daf86e9e5bd69b30382/caption.mp4?Expires=1799452800&amp;Signature=J3tmDwOllgVxB~jiG7S7bZffauVEUWLCmGPkiqVZRdjg7BaNrQYq-ZVGWMrMlrOUYnoyzlPy3Wq3BlRL22Llp8jcy7s3LVOWJW3SlxyBkCFzoE-OveaPZ8R0r3CRA4s60dGq5Oo9fcqdwNY8RSIMMGvp6nwzSg360RV8vflQSTwG0IFQ7ZADRuvQnmCy~R-Bh-bRydPvhEaNUKzh4awZg~Vy8G3x8J5Rkp6G7LN5Wtp4kwTLDjtAaCAncmbnEUtG1uEgj3vMeCarnkAuDa9NyirE7U~u9XSZaG3YzWEZ7CY83o9sAvP0SqtF1QmqN6AmUIC~UZJjYwpffyxOaxVW7Q__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Jack and Mackenzie News - Thursday 31 December</title>
       <description>New Year Honours for Nick Park, a baby gorilla at Zoo Atlanta, Solar Orbiter's Christmas Eve Venus flyby, the first place to reach 2027, Arsenal and Liverpool wins, a fostered penguin chick, Big Ben on the radio in 1923, plus otter pups and the baby pygmy hippo's debut. Spellings: plant, grass, fast.</description>

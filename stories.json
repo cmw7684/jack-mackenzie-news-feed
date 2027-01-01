@@ -695,5 +695,91 @@
         "beautiful"
       ]
     }
+  },
+  {
+    "date": "2027-01-01",
+    "stories": [
+      {
+        "segment": "top_story",
+        "area": "UK",
+        "for": "both",
+        "summary": "New Year 2027: London's Thames fireworks (12,000+ fireworks, 340+ lights and lasers, 12 minutes, ~100,000 watching) after Big Ben's midnight chimes; Madrid's Puerta del Sol 12-grapes tradition",
+        "source": "https://www.aol.co.uk/articles/revellers-seeing-2027-fireworks-drinking-234558000.html",
+        "image": "photo",
+        "follow_up": true
+      },
+      {
+        "segment": "news",
+        "area": "UK",
+        "for": "both",
+        "summary": "Storm Eric (named by Meteo-France) brings rain, wind and snow on New Year's Day; yellow snow warning 3am-3pm for Wales, southern/central England, up to 10cm above 300m; 70mph gusts in far South West",
+        "source": "https://uknip.co.uk/news/uk/uk-news/met-office-new-years-day-snow-warning-extended-south-london-storm-eric/",
+        "image": "illustration"
+      },
+      {
+        "segment": "news",
+        "area": "space",
+        "for": "Jack",
+        "summary": "Space in 2027: total solar eclipse on 2 Aug 2027, totality up to 6 min 23 s across southern Spain and North Africa (longest on land since 1991); Artemis III SLS stack at the pad in Florida (28 Dec)",
+        "source": "https://starlust.org/solar-and-lunar-eclipses-artemis-iii-a-giant-asteroid-and-more-biggest-space-events-of-2027/",
+        "image": "photo"
+      },
+      {
+        "segment": "news",
+        "area": "sport",
+        "for": "Jack",
+        "summary": "Sport in 2027: Women's Football World Cup in Brazil (24 Jun-25 Jul), Rugby World Cup in Australia (from 1 Oct), Cricket World Cup in South Africa (from 2 Oct); Maracana stadium pictured",
+        "source": "https://www.citizen.co.za/sport/biggest-sporting-events-2027-dates-information/",
+        "image": "photo"
+      },
+      {
+        "segment": "news",
+        "area": "nature",
+        "for": "Mackenzie",
+        "summary": "New species of 2026 round-up: golf-ball-sized bright-blue octopus Microeledone galapagensis near the Galapagos; new Kerguelen gentoo penguin species",
+        "source": "https://www.wyff4.com/article/new-species-discovered-2026/74813097",
+        "image": "illustration"
+      },
+      {
+        "segment": "cute_corner",
+        "area": "animals",
+        "for": "Mackenzie",
+        "summary": "Chester Zoo rock hyrax pups Russ, Spud and Jackie ('chaos potatoes') named among the rarest animal births of 2026; hyraxes' closest relative is the elephant",
+        "source": "https://www.discovermagazine.com/8-of-the-rarest-animal-births-in-2026-from-a-baby-snow-leopard-to-rock-hyrax-pups-nicknamed-chaos-potatoes-50204",
+        "image": "photo"
+      }
+    ],
+    "feature": "The Week in a Minute: ISS spacewalk pump repair (29 Dec), Edinburgh Torchlight Procession (30 Dec), Nick Park knighted (31 Dec); snowman carrots joke",
+    "on_this_day": "",
+    "comparisons": [
+      "100,000 people = filling your school hall hundreds and hundreds of times",
+      "10cm of snow = nearly as deep as your hand is long",
+      "eclipse = someone switching off the big light in the sky",
+      "Maracana from above = a giant doughnut",
+      "octopus = size of a golf ball, curls up in your palm",
+      "hyrax pups = chaos potatoes, small and round"
+    ],
+    "spellings": [
+      "beautiful",
+      "tries",
+      "flies"
+    ],
+    "spelling_list": {
+      "source": "Gmail 'Spellings' email of 7 Dec 2026",
+      "attachment": "Spellings_6C__Week_1.docx",
+      "list": [
+        "tries",
+        "flies",
+        "cries",
+        "carries",
+        "cities",
+        "studies",
+        "families",
+        "plant",
+        "grass",
+        "fast",
+        "beautiful"
+      ]
+    }
   }
 ]
